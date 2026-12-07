@@ -28,79 +28,64 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:espn-401874295@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20261219T020000
 DTEND;TZID=Europe/Vienna:20261219T053000
-SUMMARY:🏈 🏆 🌙 College Football Playoff First Round Game
+SUMMARY:🏈 🏆 🌙 #9 Indiana Hoosiers @ #8 BYU Cougars
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff First Round Gam
  e\nWoche 1\nIm Kalender wegen: College Football Playoff\n🌙 Nachtspiel (
  Wiener Zeit)\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK: 
  –\n🇺🇸 USA: ESPN\n\nStatus: Scheduled\nTV außerhalb USA nach Recht
  elage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
+LOCATION:LaVell Edwards Stadium\, Provo
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏈 🏆 🌙 College Football Playoff First Round Game
+DESCRIPTION:🏈 🏆 🌙 #9 Indiana Hoosiers @ #8 BYU Cougars
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874296@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20261219T180000
 DTEND;TZID=Europe/Vienna:20261219T213000
-SUMMARY:🏈 🏆 College Football Playoff First Round Game
+SUMMARY:🏈 🏆 #11 Iowa Hawkeyes @ #6 Tennessee Volunteers
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff First Round Gam
  e\nWoche 1\nIm Kalender wegen: College Football Playoff\n\n📺 TV\n🇦
  🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK: –\n🇺🇸 USA: ABC\, ESPN
  \n\nStatus: Scheduled\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Ge
  währ.
 CATEGORIES:College Football Playoff
+LOCATION:Neyland Stadium\, Knoxville
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏈 🏆 College Football Playoff First Round Game
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401874297@ki-sport
-DTSTAMP:20261206T052328Z
-DTSTART;TZID=Europe/Vienna:20261219T213000
-DTEND;TZID=Europe/Vienna:20261220T010000
-SUMMARY:🏈 🏆 College Football Playoff First Round Game
-DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff First Round Gam
- e\nWoche 1\nIm Kalender wegen: College Football Playoff\n\n📺 TV\n🇦
- 🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK: –\n🇺🇸 USA: TNT\, truT
- V\n\nStatus: Scheduled\nTV außerhalb USA nach Rechtelage 2026/27\, ohne G
- ewähr.
-CATEGORIES:College Football Playoff
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🏈 🏆 College Football Playoff First Round Game
+DESCRIPTION:🏈 🏆 #11 Iowa Hawkeyes @ #6 Tennessee Volunteers
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874298@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20261220T013000
 DTEND;TZID=Europe/Vienna:20261220T050000
-SUMMARY:🏈 🏆 🌙 College Football Playoff First Round Game
+SUMMARY:🏈 🏆 🌙 #10 Texas Tech Red Raiders @ #7 Miami Hurricanes
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff First Round Gam
  e\nWoche 1\nIm Kalender wegen: College Football Playoff\n🌙 Nachtspiel (
  Wiener Zeit)\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK: 
- –\n🇺🇸 USA: TNT\, truTV\n\nStatus: Scheduled\nTV außerhalb USA nac
- h Rechtelage 2026/27\, ohne Gewähr.
+ –\n🇺🇸 USA: TBS\, TNT\, truTV\n\nStatus: Scheduled\nTV außerhalb U
+ SA nach Rechtelage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
+LOCATION:Hard Rock Stadium\, Miami Gardens
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏈 🏆 🌙 College Football Playoff First Round Game
+DESCRIPTION:🏈 🏆 🌙 #10 Texas Tech Red Raiders @ #7 Miami Hurricanes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874299@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20261231T013000
 DTEND;TZID=Europe/Vienna:20261231T050000
 SUMMARY:🏈 🏆 🌙 College Football Playoff Quarterfinal at the Vrbo Fi
@@ -108,8 +93,8 @@ SUMMARY:🏈 🏆 🌙 College Football Playoff Quarterfinal at the Vrbo Fi
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Quarterfinal at
   the Vrbo Fiesta Bowl\nWoche 1\nIm Kalender wegen: College Football Playof
  f\n🌙 Nachtspiel (Wiener Zeit)\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE
- : –\n🇬🇧 UK: –\n🇺🇸 USA: TNT\, truTV\n\nStatus: Scheduled\nT
- V außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
+ : –\n🇬🇧 UK: –\n🇺🇸 USA: TBS\, TNT\, truTV\n\nStatus: Schedu
+ led\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
 LOCATION:State Farm Stadium\, Glendale
 BEGIN:VALARM
@@ -121,55 +106,70 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874320@ki-sport
-DTSTAMP:20261206T052328Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T053632Z
+DTSTART;TZID=Europe/Vienna:20270101T180000
+DTEND;TZID=Europe/Vienna:20270101T213000
 SUMMARY:🏈 🏆 College Football Playoff Quarterfinal at the Goodyear Cot
  ton Bowl Classic
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Quarterfinal at
   the Goodyear Cotton Bowl Classic\nWoche 1\nIm Kalender wegen: College Foo
  tball Playoff\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK:
-  –\n🇺🇸 USA: –\n\nStatus: Scheduled\nAnstoßzeit noch offen\nTV a
- ußerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
+  –\n🇺🇸 USA: TBS\, TNT\, truTV\n\nStatus: Scheduled\nTV außerhalb 
+ USA nach Rechtelage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
 LOCATION:AT&T Stadium\, Arlington
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401874321@ki-sport
-DTSTAMP:20261206T052328Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-TRANSP:TRANSPARENT
-SUMMARY:🏈 🏆 College Football Playoff Quarterfinal at the Rose Bowl Pr
- esented by Prudential
-DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Quarterfinal at
-  the Rose Bowl Presented by Prudential\nWoche 1\nIm Kalender wegen: Colleg
- e Football Playoff\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE: –\n🇬
- 🇧 UK: –\n🇺🇸 USA: –\n\nStatus: Scheduled\nAnstoßzeit noch off
- en\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
-CATEGORIES:College Football Playoff
-LOCATION:Rose Bowl\, Pasadena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏈 🏆 College Football Playoff Quarterfinal at the Goodyear
+  Cotton Bowl Classic
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874342@ki-sport
-DTSTAMP:20261206T052328Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T053632Z
+DTSTART;TZID=Europe/Vienna:20270101T220000
+DTEND;TZID=Europe/Vienna:20270102T013000
 SUMMARY:🏈 🏆 College Football Playoff Quarterfinal at the Chick-fil-A 
  Peach Bowl
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Quarterfinal at
   the Chick-fil-A Peach Bowl\nWoche 1\nIm Kalender wegen: College Football 
  Playoff\n\n📺 TV\n🇦🇹 AT: –\n🇩🇪 DE: –\n🇬🇧 UK: –\n
- 🇺🇸 USA: –\n\nStatus: Scheduled\nAnstoßzeit noch offen\nTV außerh
- alb USA nach Rechtelage 2026/27\, ohne Gewähr.
+ 🇺🇸 USA: ABC\, ESPN\n\nStatus: Scheduled\nTV außerhalb USA nach Rech
+ telage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
 LOCATION:Mercedes-Benz Stadium\, Atlanta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏈 🏆 College Football Playoff Quarterfinal at the Chick-fi
+ l-A Peach Bowl
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874321@ki-sport
+DTSTAMP:20261207T053632Z
+DTSTART;TZID=Europe/Vienna:20270102T020000
+DTEND;TZID=Europe/Vienna:20270102T053000
+SUMMARY:🏈 🏆 🌙 College Football Playoff Quarterfinal at the Rose Bo
+ wl Presented by Prudential
+DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Quarterfinal at
+  the Rose Bowl Presented by Prudential\nWoche 1\nIm Kalender wegen: Colleg
+ e Football Playoff\n🌙 Nachtspiel (Wiener Zeit)\n\n📺 TV\n🇦🇹 AT:
+  –\n🇩🇪 DE: –\n🇬🇧 UK: –\n🇺🇸 USA: ESPN\n\nStatus: Sc
+ heduled\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
+CATEGORIES:College Football Playoff
+LOCATION:Rose Bowl\, Pasadena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏈 🏆 🌙 College Football Playoff Quarterfinal at the Ros
+ e Bowl Presented by Prudential
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874300@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20270115T013000
 DTEND;TZID=Europe/Vienna:20270115T050000
 SUMMARY:🏈 🏆 🌙 College Football Playoff Semifinal at the Capital On
@@ -177,8 +177,8 @@ SUMMARY:🏈 🏆 🌙 College Football Playoff Semifinal at the Capital On
 DESCRIPTION:NCAA Football Playoff\nCollege Football Playoff Semifinal at th
  e Capital One Orange Bowl\nWoche 1\nIm Kalender wegen: College Football Pl
  ayoff\n🌙 Nachtspiel (Wiener Zeit)\n\n📺 TV\n🇦🇹 AT: –\n🇩
- 🇪 DE: –\n🇬🇧 UK: –\n🇺🇸 USA: TNT\, truTV\n\nStatus: Sched
- uled\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
+ 🇪 DE: –\n🇬🇧 UK: –\n🇺🇸 USA: TBS\, TNT\, truTV\n\nStatus:
+  Scheduled\nTV außerhalb USA nach Rechtelage 2026/27\, ohne Gewähr.
 CATEGORIES:College Football Playoff
 LOCATION:Hard Rock Stadium\, Miami Gardens
 BEGIN:VALARM
@@ -190,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874301@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20270116T013000
 DTEND;TZID=Europe/Vienna:20270116T050000
 SUMMARY:🏈 🏆 🌙 College Football Playoff Semifinal at the Allstate S
@@ -211,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872910@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -225,7 +225,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872911@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -239,7 +239,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872912@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -253,7 +253,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872913@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -267,7 +267,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872914@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -281,7 +281,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872915@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -295,7 +295,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872916@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -309,7 +309,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872917@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -323,7 +323,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872918@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -337,7 +337,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872919@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -351,7 +351,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874322@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20270126T013000
 DTEND;TZID=Europe/Vienna:20270126T050000
 SUMMARY:🏈 🏆 🌙 College Football Playoff National Championship Prese
@@ -372,7 +372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872920@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -386,7 +386,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401872921@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -400,7 +400,7 @@ CATEGORIES:NFL Playoffs
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401873270@ki-sport
-DTSTAMP:20261206T052328Z
+DTSTAMP:20261207T053632Z
 DTSTART;TZID=Europe/Vienna:20270215T003000
 DTEND;TZID=Europe/Vienna:20270215T040000
 SUMMARY:🏈 🏆 🌙 Super Bowl LXI
